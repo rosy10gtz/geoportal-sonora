@@ -14,6 +14,12 @@ Geoportal básico interactivo (dashboard) para visualizar indicadores municipale
 3. % de viviendas particulares habitadas con internet (`VPH_INTER / VIVPAR_HAB * 100`).
 4. Escolaridad promedio / grado promedio de escolaridad (`GRAPROES`, años).
 
+### Validación (solo % viviendas con automóvil)
+- Formulario en el panel izquierdo (visible cuando el indicador activo es `% viviendas con automóvil`) para registrar validación por municipio.
+- Campos: municipio, valor original (solo lectura), valor validado (%), estatus (`validado/observacion/pendiente/rechazado`), quién validó, observaciones.
+- Se guarda en Supabase (Postgres) y se muestran los registros en la tabla "Resultados de validación" bajo el mapa.
+- API: `GET/POST /api/validaciones-automovil`.
+
 ### UI actual
 - Mapa a la **derecha**; panel izquierdo con selector de indicador (tema), municipio seleccionado, tarjetas resumen y tabla comparativa.
 - Mapa base con selector de capas: **OpenStreetMap** (default), **Satélite (Esri World Imagery)** y **Mapa claro**.

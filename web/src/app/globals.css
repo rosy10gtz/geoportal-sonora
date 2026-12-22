@@ -105,3 +105,35 @@ tr.selected td { background: var(--accent-soft); }
   margin-top: 80px;
   margin-left: 10px;
 }
+
+/* Formulario de validación */
+.val-form { display: flex; flex-direction: column; gap: 10px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.val-form input, .val-form select, .val-form textarea {
+  width: 100%; padding: 9px 10px; border: 1px solid #cfd9e1; border-radius: 8px; font-size: 13px;
+  background: #fff; color: var(--ink); font-family: inherit;
+}
+.val-form textarea { resize: vertical; min-height: 64px; }
+.input-readonly { background: #f4f7f8 !important; color: #556; }
+.btn-primary {
+  background: #1f6f5c; color: #fff; border: none; padding: 10px 14px; border-radius: 8px;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.btn-primary:hover { background: #195c4d; }
+.btn-primary:disabled { opacity: 0.7; cursor: default; }
+.msg-ok { padding: 9px 10px; border-radius: 8px; background: #ecf7f2; color: #1f6a52; font-size: 13px; border: 1px solid #cfe6da; }
+.msg-err { padding: 9px 10px; border-radius: 8px; background: #fff4f4; color: #9a2f2f; font-size: 13px; border: 1px solid #f0d6d6; }
+
+/* Tabla de validaciones */
+.validaciones-panel { border-top: 1px solid var(--line); }
+.validaciones-table-wrap { max-height: 280px; }
+.obs-cell { max-width: 260px; white-space: normal; color: #556; font-size: 12px; }
+.badge { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; text-transform: capitalize; }
+.badge-validado { background: #e6f4ee; color: #1f6a52; }
+.badge-observacion { background: #fff7e6; color: #9a6b12; }
+.badge-pendiente { background: #eef2f6; color: #5a6a76; }
+.badge-rechazado { background: #fdebec; color: #a33a3a; }
+
+@media (max-width: 640px) {
+  .form-row { grid-template-columns: 1fr; }
+}
