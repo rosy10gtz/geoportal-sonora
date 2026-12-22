@@ -128,7 +128,7 @@ export default function MapView({ data, indicator, meta, selected, onSelect }) {
   return (
     <MapContainer center={[29.5, -110.5]} zoom={6} className="map" scrollWheelZoom={true}>
       <LayersControl position="topright">
-        <LayersControl.BaseLayer checked name="Mapa claro">
+        <LayersControl.BaseLayer name="Mapa claro">
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> colaboradores &copy; <a href="https://carto.com/">CARTO</a>'
             url="https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png"
@@ -140,7 +140,7 @@ export default function MapView({ data, indicator, meta, selected, onSelect }) {
             url="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
           />
         </LayersControl.BaseLayer>
-        <LayersControl.BaseLayer name="OpenStreetMap">
+        <LayersControl.BaseLayer checked name="OpenStreetMap">
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> colaboradores'
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"

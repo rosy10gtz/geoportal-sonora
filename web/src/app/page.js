@@ -117,8 +117,8 @@ export default function Home() {
                 </select>
               </div>
               <p className="help">
-                Usa el control de capas en el mapa (esquina superior derecha) para cambiar entre
-                <strong> mapa claro</strong>, <strong>satélite</strong> u OpenStreetMap.
+                De entrada aparece <strong>OpenStreetMap</strong>. Usa el control de capas en el mapa
+                (esquina superior derecha) para cambiar entre OpenStreetMap, <strong>satélite</strong> o <strong>mapa claro</strong>.
               </p>
               <div className="selected-box">
                 <span className="selected-label">Municipio seleccionado</span>

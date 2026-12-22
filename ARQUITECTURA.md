@@ -16,7 +16,7 @@ Geoportal básico interactivo (dashboard) para visualizar indicadores municipale
 
 ### UI actual
 - Mapa a la **derecha**; panel izquierdo con selector de indicador (tema), municipio seleccionado, tarjetas resumen y tabla comparativa.
-- Mapa base con selector de capas: **Mapa claro** (default), **Satélite (Esri World Imagery)** y **OpenStreetMap**.
+- Mapa base con selector de capas: **OpenStreetMap** (default), **Satélite (Esri World Imagery)** y **Mapa claro**.
 - Coropleta por municipio según indicador seleccionado + tooltip con los 4 indicadores + leyenda.
 - Clic en mapa/tabla selecciona municipio.
 
