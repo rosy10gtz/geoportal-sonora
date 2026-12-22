@@ -99,3 +99,9 @@ tr.selected td { background: var(--accent-soft); }
 @media (max-width: 460px) {
   .cards { grid-template-columns: 1fr; }
 }
+
+/* Leyenda del mapa: lado izquierdo, parte media-superior */
+.leaflet-top.leaflet-left .legend.leaflet-control {
+  margin-top: 80px;
+  margin-left: 10px;
+}

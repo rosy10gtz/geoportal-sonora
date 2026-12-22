@@ -46,9 +46,9 @@ function FitBounds({ data }) {
 function Legend({ brks, palette, meta }) {
   const map = useMap();
   useEffect(() => {
-    const legend = L.control({ position: "bottomright" });
+    const legend = L.control({ position: "topleft" });
     legend.onAdd = () => {
-      const div = L.DomUtil.create("div", "legend");
+      const div = L.DomUtil.create("div", "legend legend-left");
       let html = `<h4>${meta.label}</h4>`;
       if (!brks.length) {
         html += '<div class="row">Sin datos</div>';
